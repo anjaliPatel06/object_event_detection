@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+data/X.npy
+data/y.npy
+
+event_model.pth
+
+runs/
+*.pt
+
+videos/*.mp4
